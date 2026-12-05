@@ -55,6 +55,7 @@ section{position:relative;}
   display:flex;
   align-items:center;
   gap:10px;
+  line-height:1.5;
   margin-bottom:18px;
 }
 .eyebrow::before{
@@ -62,6 +63,7 @@ section{position:relative;}
   width:22px;height:1px;
   background:var(--gold-2);
   display:inline-block;
+  flex-shrink:0;
 }
 
 h1,h2,h3,h4{
@@ -260,7 +262,7 @@ nav.links > a:hover::after, nav.links > a.active::after{width:calc(100% - 28px);
 .hero{
   min-height:100vh;
   display:flex; align-items:center;
-  padding-top:120px;
+  padding-top:180px;
   padding-bottom:100px;
   position:relative;
   background:
